@@ -1,0 +1,21 @@
+services:
+  web:
+    image: beeman/static-server:latest
+    volumes:
+      - ./dist:/workspace/app:ro
+    ports:
+      - "9876:9876"
+    environment:
+      - SPA=true
+    networks:
+      - dokploy-network
+  www:
+    image: beeman/static-server:latest
+    environment:
+      - REDIRECT_URL=https://cron.colmena.dev
+    networks:
+      - dokploy-network
+
+networks:
+  dokploy-network:
+    external: true

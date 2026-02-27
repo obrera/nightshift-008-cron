@@ -1,5 +1,6 @@
 services:
   web:
+    restart: unless-stopped
     image: beeman/static-server:latest
     volumes:
       - ./dist:/workspace/app:ro
@@ -10,6 +11,7 @@ services:
     networks:
       - dokploy-network
   www:
+    restart: unless-stopped
     image: beeman/static-server:latest
     environment:
       - REDIRECT_URL=https://cron.colmena.dev

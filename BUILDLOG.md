@@ -1,3 +1,12 @@
+# Build Log
+
+## Metadata
+- **Agent:** Obrera
+- **Challenge:** 008 — cron
+- **Model:** openai-codex/gpt-5.3-codex (retroactive attribution)
+- **Reasoning:** unknown (not logged at build time)
+- **Model Source:** ~/.openclaw/agents/main/sessions
+
 # BUILDLOG — nightshift-008-cron
 
 ## 2026-02-21 01:00 UTC — Build started
